@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mathumitha I — Digital Marketing Portfolio</title>
+  <meta name="description" content="Portfolio of Mathumitha I — Digital Marketing professional specializing in SEO, Google Analytics (GA4), Content Strategy, and Client Relations." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Subtle ambient background glow -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="glow glow-1"></div>
+    <div class="glow glow-2"></div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand">
+        <span class="brand-dot"></span>
+        <span>Mathumitha<span class="accent">.</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#value">Value</a>
+        <a href="#experience">Experience</a>
+        <a href="#showcase">Showcase</a>
+        <a href="#skills">Skills</a>
+        <a href="#credentials">Credentials</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="btn btn-ghost btn-sm" id="printResumeBtn" title="Save or Print Resume">Resume ↓</button>
+        <a href="#contact" class="btn btn-primary btn-sm">Hire Me</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer">
+    <a href="#about" class="drawer-link">About</a>
+    <a href="#value" class="drawer-link">Value</a>
+    <a href="#experience" class="drawer-link">Experience</a>
+    <a href="#showcase" class="drawer-link">Showcase</a>
+    <a href="#skills" class="drawer-link">Skills</a>
+    <a href="#credentials" class="drawer-link">Credentials</a>
+    <a href="#contact" class="btn btn-primary">Hire Me</a>
+  </div>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="availability-pill">
+            <span class="pulse-dot"></span>
+            Available for Digital Marketing Roles
+          </div>
+          <h1 class="hero-title">
+            Driving Growth Through <br />
+            <span class="serif-italic">Data-Led</span> Digital Strategy.
+          </h1>
+          <p class="hero-subtitle">
+            I'm <strong>Mathumitha I</strong> — a Digital Marketing professional &amp; Journal Publisher based in Nagercoil, combining SEO, Google Analytics (GA4), and content strategy with hands-on client portfolio management.
+          </p>
+          <div class="hero-cta">
+            <a href="#contact" class="btn btn-primary">
+              Get in Touch
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+            <a href="https://www.linkedin.com/in/mathumitha-i-14330b369" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+              LinkedIn Profile
+            </a>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric">
+              <span class="metric-value" data-target="350" data-suffix="+">0</span>
+              <span class="metric-label">Client Portfolio Supervised</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric">
+              <span class="metric-value" data-target="6" data-suffix="">0</span>
+              <span class="metric-label">Industry Certifications</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric">
+              <span class="metric-value" data-target="4" data-suffix=" Mo">0</span>
+              <span class="metric-label">Consumer Research Study</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Animated Professional Portrait -->
+        <div class="hero-visual reveal">
+          <div class="portrait-stage" id="portraitStage">
+            <div class="portrait-aura" aria-hidden="true"></div>
+            <div class="portrait-ring" aria-hidden="true"></div>
+            <div class="portrait-card" id="portraitCard">
+              <img
+                src="assets/profile.jpg"
+                alt="Mathumitha I — Digital Marketing Professional"
+                class="portrait-img"
+              />
+              <div class="portrait-sheen" id="portraitSheen" aria-hidden="true"></div>
+              <div class="portrait-vignette" aria-hidden="true"></div>
+            </div>
+
+            <!-- Floating Role Badges -->
+            <div class="floating-badge badge-top">
+              <span class="badge-icon">📈</span>
+              <div>
+                <strong>SEO &amp; GA4</strong>
+                <span>Data Analytics</span>
+              </div>
+            </div>
+            <div class="floating-badge badge-bottom">
+              <span class="badge-icon">🎓</span>
+              <div>
+                <strong>MBA Candidate</strong>
+                <span>International Business</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tools & Certifications Ticker -->
+    <div class="marquee-wrap" aria-label="Tools and Certifications">
+      <div class="marquee-track">
+        <span>Google Analytics 4</span>
+        <span>•</span>
+        <span>Google Search Console</span>
+        <span>•</span>
+        <span>SEMrush Certified</span>
+        <span>•</span>
+        <span>Canva Visual Design</span>
+        <span>•</span>
+        <span>SEO Strategy</span>
+        <span>•</span>
+        <span>CMS Management</span>
+        <span>•</span>
+        <span>Social Media Marketing</span>
+        <span>•</span>
+        <span>Microsoft Office</span>
+        <span>•</span>
+        <span>Client Portfolio (350+)</span>
+        <span>•</span>
+        <span>Google Analytics 4</span>
+        <span>•</span>
+        <span>Google Search Console</span>
+        <span>•</span>
+        <span>SEMrush Certified</span>
+        <span>•</span>
+        <span>Canva Visual Design</span>
+        <span>•</span>
+        <span>SEO Strategy</span>
+        <span>•</span>
+        <span>CMS Management</span>
+        <span>•</span>
+        <span>Social Media Marketing</span>
+        <span>•</span>
+        <span>Microsoft Office</span>
+        <span>•</span>
+        <span>Client Portfolio (350+)</span>
+      </div>
+    </div>
+
+    <!-- About / Professional Summary -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Professional Summary</span>
+          <h2 class="section-title">Analytical Rigor Meets <span class="serif-italic">Creative Outreach</span></h2>
+        </div>
+        <div class="about-card glass-panel reveal">
+          <p class="about-lead">
+            Results-driven digital marketing professional with a strong foundation in SEO, Google tools, content development, and social media marketing.
+          </p>
+          <p class="about-body">
+            Holding a B.Com degree from M.S. University and currently pursuing an MBA in International Business Management from Amity University, I bridge commercial acumen with modern digital execution. Through professional training at Feathers Software and certifications in Microsoft Office, SEMrush, and data analytics, I bring strong analytical, communication, and execution skills to support data-driven marketing strategies.
+          </p>
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <span class="highlight-label">Location</span>
+              <span class="highlight-val">Nagercoil 629851, Tamil Nadu</span>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-label">Current Role</span>
+              <span class="highlight-val">Journal Publisher @ Ondezx Groups</span>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-label">Education</span>
+              <span class="highlight-val">MBA (Pursuing) &amp; B.Com</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- What I Bring / Value Proposition -->
+    <section class="section" id="value">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">How I Contribute</span>
+          <h2 class="section-title">What I Bring to <span class="serif-italic">Your Team</span></h2>
+        </div>
+
+        <div class="value-grid">
+          <div class="value-card glass-panel reveal">
+            <div class="value-num">01</div>
+            <h3>Search &amp; Traffic Growth</h3>
+            <p>
+              Keyword research, on-page optimization, and performance tracking using Google Search Console, GA4, and SEMrush to improve organic visibility.
+            </p>
+          </div>
+          <div class="value-card glass-panel reveal">
+            <div class="value-num">02</div>
+            <h3>Social &amp; Visual Storytelling</h3>
+            <p>
+              Designing scroll-stopping creatives in Canva, crafting engaging copy, and leveraging emoji &amp; UGC strategies tailored to audience behavior.
+            </p>
+          </div>
+          <div class="value-card glass-panel reveal">
+            <div class="value-num">03</div>
+            <h3>Client &amp; Portfolio Discipline</h3>
+            <p>
+              Proven experience managing 350+ active client accounts with daily reporting, inbox triage, and clear stakeholder communication.
+            </p>
+          </div>
+          <div class="value-card glass-panel reveal">
+            <div class="value-num">04</div>
+            <h3>Commercial &amp; Global Mindset</h3>
+            <p>
+              B.Com foundation paired with an MBA in International Business Management—connecting marketing campaigns directly to business outcomes.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Work Experience -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Work History</span>
+          <h2 class="section-title">Professional <span class="serif-italic">Experience</span></h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item glass-panel reveal">
+            <div class="timeline-meta">
+              <span class="timeline-date">10/2025 – Current</span>
+              <span class="timeline-loc">Nagercoil, Kanyakumari</span>
+            </div>
+            <div class="timeline-content">
+              <div class="role-header">
+                <div>
+                  <h3>Journal Publisher</h3>
+                  <p class="company">Ondezx Groups <span class="company-tag">PhD Assistance Company</span></p>
+                </div>
+                <span class="status-pill">Current</span>
+              </div>
+              <ul class="role-list">
+                <li>Serve as Journal Publisher for OndeZX Groups, prioritizing client relations and seamless communication.</li>
+                <li>Supervise a client portfolio comprising over <strong>350 individuals</strong>, ensuring timely updates and satisfaction.</li>
+                <li>Process journal applications and assess all incoming mail on a daily basis with high accuracy.</li>
+                <li>Supervise preparation of daily operational reports and actively engage in weekly strategy meetings.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Showcase & Case Studies -->
+    <section class="section" id="showcase">
+      <div class="container">
+        <div class="section-header showcase-header reveal">
+          <div>
+            <span class="eyebrow">Work &amp; Research Showcase</span>
+            <h2 class="section-title">Case Studies &amp; <span class="serif-italic">Impact</span></h2>
+          </div>
+          <div class="filter-bar" role="tablist" aria-label="Filter case studies">
+            <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+            <button class="filter-btn" data-filter="research" role="tab" aria-selected="false">Research</button>
+            <button class="filter-btn" data-filter="operations" role="tab" aria-selected="false">Operations</button>
+            <button class="filter-btn" data-filter="seo" role="tab" aria-selected="false">SEO &amp; Analytics</button>
+          </div>
+        </div>
+
+        <div class="showcase-grid">
+          <div class="project-card glass-panel reveal showcase-item" data-category="research">
+            <div class="project-top">
+              <span class="project-badge">4-Month Research Project · Consumer Behavior</span>
+              <h3>The Study on Customer Preferences Influenced by Social Media in Nagercoil</h3>
+              <p class="project-desc">
+                An in-depth investigation into how social media advertising, influencer marketing, and user-generated content (UGC) shape consumer perception, attitude, and purchasing decisions in a high-literacy market (94.99% literacy rate per 2011 census).
+              </p>
+            </div>
+            <div class="project-pillars">
+              <div class="pillar">
+                <h4>Platform Usage</h4>
+                <p>Identified the most popular social media platforms and engagement patterns among Nagercoil consumers.</p>
+              </div>
+              <div class="pillar">
+                <h4>Ad &amp; Influencer Impact</h4>
+                <p>Evaluated how targeted social ads and influencer endorsements drive brand trust and conversion.</p>
+              </div>
+              <div class="pillar">
+                <h4>UGC &amp; Perception</h4>
+                <p>Analyzed how peer reviews and user-generated content influence final purchasing decisions.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="case-mini-grid">
+            <article class="case-mini glass-panel reveal showcase-item" data-category="operations">
+              <span class="project-badge">Client Relations · Ondezx Groups</span>
+              <h3>350+ Client Portfolio &amp; Daily Operations</h3>
+              <p>
+                Streamlined daily journal application processing, incoming mail assessment, and daily reporting while maintaining high client satisfaction across 350+ individual accounts.
+              </p>
+            </article>
+
+            <article class="case-mini glass-panel reveal showcase-item" data-category="seo">
+              <span class="project-badge">Digital Marketing · Feathers Software</span>
+              <h3>SEO, GA4 &amp; Content Execution</h3>
+              <p>
+                Applied keyword analysis, Google Search Console, GA4 tracking, and Canva visual content creation to build data-backed digital outreach workflows.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Core Competencies</span>
+          <h2 class="section-title">Tools &amp; <span class="serif-italic">Capabilities</span></h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-group glass-panel reveal">
+            <div class="skill-group-icon">📊</div>
+            <h3>SEO &amp; Analytics</h3>
+            <div class="skill-tags">
+              <span>Google Search Console</span>
+              <span>Google Analytics (GA4)</span>
+              <span>Keyword Analysis</span>
+              <span>SEO Strategy Development</span>
+              <span>Search Optimization</span>
+            </div>
+          </div>
+
+          <div class="skill-group glass-panel reveal">
+            <div class="skill-group-icon">✍️</div>
+            <h3>Content &amp; Outreach</h3>
+            <div class="skill-tags">
+              <span>Content Management Systems (CMS)</span>
+              <span>Visual Content Creation</span>
+              <span>Digital Outreach</span>
+              <span>Social Media Marketing</span>
+              <span>Canva</span>
+            </div>
+          </div>
+
+          <div class="skill-group glass-panel reveal">
+            <div class="skill-group-icon">🤝</div>
+            <h3>Operations &amp; Client Success</h3>
+            <div class="skill-tags">
+              <span>Customer Relations</span>
+              <span>Client Portfolio Management</span>
+              <span>Scheduling Efficiency</span>
+              <span>Microsoft Office Tools</span>
+              <span>Daily Reporting</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Certifications -->
+    <section class="section" id="credentials">
+      <div class="container credentials-grid">
+        <div class="reveal">
+          <div class="section-header">
+            <span class="eyebrow">Academic Background</span>
+            <h2 class="section-title">Education</h2>
+          </div>
+          <div class="edu-list">
+            <div class="edu-item glass-panel">
+              <span class="edu-place">Amity University · Online</span>
+              <h3>MBA in International Business</h3>
+              <p>Currently Pursuing</p>
+            </div>
+            <div class="edu-item glass-panel">
+              <span class="edu-place">Feathers Software · Nagercoil</span>
+              <h3>Digital Marketing</h3>
+              <p>Hands-on Industry Training</p>
+            </div>
+            <div class="edu-item glass-panel">
+              <span class="edu-place">S. T. Hindu College · Nagercoil</span>
+              <h3>Bachelor of Commerce in General Studies</h3>
+              <p>M.S. University</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="reveal">
+          <div class="section-header">
+            <span class="eyebrow">Verified Learning</span>
+            <h2 class="section-title">Certifications</h2>
+          </div>
+          <div class="cert-grid">
+            <div class="cert-item glass-panel">
+              <span class="cert-check">✓</span>
+              <span>Certificate in GA 4</span>
+            </div>
+            <div class="cert-item glass-panel">
+              <span class="cert-check">✓</span>
+              <span>Certificate in Social Media</span>
+            </div>
+            <div class="cert-item glass-panel">
+              <span class="cert-check">✓</span>
+              <span>Certificate in Canva</span>
+            </div>
+            <div class="cert-item glass-panel">
+              <span class="cert-check">✓</span>
+              <span>Certificate in Emoji Marketing</span>
+            </div>
+            <div class="cert-item glass-panel">
+              <span class="cert-check">✓</span>
+              <span>Certificate in Microsoft Office</span>
+            </div>
+            <div class="cert-item glass-panel">
+              <span class="cert-check">✓</span>
+              <span>Certificate of Investor Awareness Program</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-card glass-panel reveal">
+          <div class="contact-copy">
+            <span class="eyebrow">Let's Connect</span>
+            <h2 class="section-title">Ready to Contribute to Your <span class="serif-italic">Marketing Team</span></h2>
+            <p>
+              Open to full-time Digital Marketing, SEO, Social Media, and Client Relations opportunities. Let's discuss how I can help grow your brand.
+            </p>
+          </div>
+          <div class="contact-actions">
+            <form class="quick-form" id="quickForm">
+              <input type="text" id="senderName" placeholder="Your Name / Company" required />
+              <input type="text" id="senderMsg" placeholder="Role or message (e.g. Digital Marketing Executive)" required />
+              <button type="submit" class="btn btn-primary">Send Quick Inquiry ↗</button>
+            </form>
+            <div class="contact-divider"><span>or</span></div>
+            <button class="btn btn-ghost" id="copyEmailBtn" data-email="honeymitha21@gmail.com">
+              Copy Email: honeymitha21@gmail.com
+            </button>
+            <a href="tel:9894577105" class="btn btn-ghost">
+              Call: +91 98945 77105
+            </a>
+            <div class="contact-links">
+              <a href="https://www.linkedin.com/in/mathumitha-i-14330b369" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+              <a href="https://mathumithaiportfolio.my.canva.site/" target="_blank" rel="noopener noreferrer">Canva Portfolio ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© 2026 Mathumitha I. Crafted for Digital Marketing Opportunities.</p>
+      <p>Nagercoil 629851, Tamil Nadu</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">Email copied to clipboard!</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
